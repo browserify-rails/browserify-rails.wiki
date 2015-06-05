@@ -13,3 +13,4 @@ Roadmap
  * fix issues with running on Travis CI or find another compatible CI to use
  * consider using rspec
  * simplify test setup (going away from Tilt may help with this)
+5. Ability to exclude files or file patterns/globs from being browserified
