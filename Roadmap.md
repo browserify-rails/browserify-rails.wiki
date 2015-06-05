@@ -5,6 +5,7 @@ Roadmap
  * getting started
  * sweet spot of using browserify-rails and alternatives
    * single bundle vs multiple bundles
+ * remove support for require/exclude due to being broken in node-browserify after 4.x?
  * ReactJS components
  * source maps
 3. Remove dependencies
